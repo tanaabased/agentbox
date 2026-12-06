@@ -33,14 +33,14 @@
   ],
   "type": "module",
   "devDependencies": {
-    "@tanaab/codex-tools": "^1.0.3",
+    "@tanaab/codex-tools": "^1.1.0",
     "@eslint/js": "^10.0.1",
     "@lando/leia": "2.0.0",
-    "eslint": "^10.11.0",
-    "eslint-config-prettier": "^10.1.1",
-    "globals": "^17.12.0",
-    "mocha": "^12.0.2",
-    "prettier": "^3.9.9",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "mocha": "^12.0.3",
+    "prettier": "^3.10.2",
     "shellcheck": "^4.1.0"
   },
   "scripts": {
